@@ -1,0 +1,11 @@
+{
+  "research_topic": "深度学习在医学影像中的应用",
+  "candidate_papers": 45,
+  "selected_papers": 30,
+  "topic_count": 5,
+  "relation_count": 25,
+  "reference_count": 30,
+  "review_characters": 2100,
+  "supplementary_rounds": 1,
+  "validation": "PASS"
+}

@@ -1,0 +1,827 @@
+{
+  "retrieval_metadata": {
+    "research_topic": "无人机路径规划",
+    "timestamp": "2026-08-06T06:13:06.318706+00:00",
+    "tool_version": "2.0.0"
+  },
+  "search_keywords": {
+    "concepts": {
+      "core_concept": [
+        "UAV path planning",
+        "unmanned aerial vehicle trajectory planning",
+        "drone route planning"
+      ],
+      "method_technique": [
+        "optimization algorithms",
+        "reinforcement learning",
+        "A* algorithm",
+        "genetic algorithm",
+        "particle swarm optimization",
+        "RRT",
+        "deep learning"
+      ],
+      "mechanism": [
+        "collision avoidance",
+        "obstacle avoidance",
+        "energy efficiency",
+        "coverage",
+        "dynamic environment adaptation"
+      ],
+      "outcome": [
+        "optimal path",
+        "flight time reduction",
+        "energy consumption",
+        "safety",
+        "mission success rate"
+      ],
+      "context": [
+        "search and rescue",
+        "agriculture",
+        "delivery",
+        "surveillance",
+        "military",
+        "urban environment",
+        "indoor navigation"
+      ],
+      "synonyms": [
+        "UAV",
+        "drone",
+        "unmanned aerial system",
+        "UAS",
+        "quadrotor",
+        "multi-rotor",
+        "aerial robot"
+      ]
+    },
+    "queries": [
+      {
+        "language": "English",
+        "query": "UAV path planning survey"
+      },
+      {
+        "language": "English",
+        "query": "drone trajectory optimization algorithm"
+      },
+      {
+        "language": "English",
+        "query": "unmanned aerial vehicle collision avoidance path planning"
+      },
+      {
+        "language": "English",
+        "query": "reinforcement learning UAV navigation"
+      },
+      {
+        "language": "English",
+        "query": "genetic algorithm drone route planning"
+      },
+      {
+        "language": "English",
+        "query": "energy efficient UAV path planning"
+      },
+      {
+        "language": "English",
+        "query": "UAV path planning dynamic environment"
+      },
+      {
+        "language": "English",
+        "query": "drone delivery route optimization"
+      },
+      {
+        "language": "English",
+        "query": "aerial robot path planning obstacle avoidance"
+      },
+      {
+        "language": "English",
+        "query": "UAS mission planning coverage"
+      }
+    ]
+  },
+  "papers": [
+    {
+      "paper_id": "2402.10529v1",
+      "title": "Energy-aware Multi-UAV Coverage Mission Planning with Optimal Speed of Flight",
+      "authors": [
+        "Denys Datsko",
+        "Frantisek Nekovar",
+        "Robert Penicka",
+        "Martin Saska"
+      ],
+      "year": 2024,
+      "abstract": "This paper tackles the problem of planning minimum-energy coverage paths for multiple UAVs. The addressed Multi-UAV Coverage Path Planning (mCPP) is a crucial problem for many UAV applications such as inspection and aerial survey. However, the typical path-length objective of existing approaches does not directly minimize the energy consumption, nor allows for constraining energy of individual paths by the battery capacity. To this end, we propose a novel mCPP method that uses the optimal flight speed for minimizing energy consumption per traveled distance and a simple yet precise energy consumption estimation algorithm that is utilized during the mCPP planning phase. The method decomposes a given area with boustrophedon decomposition and represents the mCPP as an instance of Multiple Set Traveling Salesman Problem with a minimum energy objective and energy consumption constraint. The proposed method is shown to outperform state-of-the-art methods in terms of computational time and energy efficiency of produced paths. The experimental results show that the accuracy of the energy consumption estimation is on average 97% compared to real flight consumption. The feasibility of the proposed method was verified in a real-world coverage experiment with two UAVs.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": "10.1109/LRA.2024.3358581",
+      "url": "https://arxiv.org/abs/2402.10529v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning survey"
+    },
+    {
+      "paper_id": "2312.06225v1",
+      "title": "Learning-Based UAV Path Planning for Data Collection with Integrated Collision Avoidance",
+      "authors": [
+        "Xueyuan Wang",
+        "M. Cenk Gursoy",
+        "Tugba Erpek",
+        "Yalin E. Sagduyu"
+      ],
+      "year": 2023,
+      "abstract": "Unmanned aerial vehicles (UAVs) are expected to be an integral part of wireless networks, and determining collision-free trajectory in multi-UAV non-cooperative scenarios while collecting data from distributed Internet of Things (IoT) nodes is a challenging task. In this paper, we consider a path planning optimization problem to maximize the collected data from multiple IoT nodes under realistic constraints. The considered multi-UAV non-cooperative scenarios involve random number of other UAVs in addition to the typical UAV, and UAVs do not communicate or share information among each other. We translate the problem into a Markov decision process (MDP) with parameterized states, permissible actions, and detailed reward functions. Dueling double deep Q-network (D3QN) is proposed to learn the decision making policy for the typical UAV, without any prior knowledge of the environment (e.g., channel propagation model and locations of the obstacles) and other UAVs (e.g., their missions, movements, and policies). The proposed algorithm can adapt to various missions in various scenarios, e.g., different numbers and positions of IoT nodes, different amount of data to be collected, and different numbers and positions of other UAVs. Numerical results demonstrate that real-time navigation can be efficiently performed with high success rate, high data collection rate, and low collision rate.",
+      "venue": "eess.SP",
+      "citation_count": 0,
+      "doi": "10.1109/JIOT.2022.3153585",
+      "url": "https://arxiv.org/abs/2312.06225v1",
+      "source": "arXiv",
+      "retrieved_by_query": "unmanned aerial vehicle collision avoidance path planning"
+    },
+    {
+      "paper_id": "2601.06728v1",
+      "title": "Robust Evacuation for Multi-Drone Failure in Drone Light Shows",
+      "authors": [
+        "Minhyuk Park",
+        "Aloysius K. Mok",
+        "Tsz-Chiu Au"
+      ],
+      "year": 2026,
+      "abstract": "Drone light shows have emerged as a popular form of entertainment in recent years. However, several high-profile incidents involving large-scale drone failures -- where multiple drones simultaneously fall from the sky -- have raised safety and reliability concerns. To ensure robustness, we propose a drone parking algorithm designed specifically for multiple drone failures in drone light shows, aimed at mitigating the risk of cascading collisions by drone evacuation and enabling rapid recovery from failures by leveraging strategically placed hidden drones. Our algorithm integrates a Social LSTM model with attention mechanisms to predict the trajectories of failing drones and compute near-optimal evacuation paths that minimize the likelihood of surviving drones being hit by fallen drones. In the recovery node, our system deploys hidden drones (operating with their LED lights turned off) to replace failed drones so that the drone light show can continue. Our experiments showed that our approach can greatly increase the robustness of a multi-drone system by leveraging deep learning to predict the trajectories of fallen drones.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2601.06728v1",
+      "source": "arXiv",
+      "retrieved_by_query": "drone trajectory optimization algorithm"
+    },
+    {
+      "paper_id": "2601.20693v1",
+      "title": "Drone-Aided Blood Collection Routing Problem: A Column Generation Approach",
+      "authors": [
+        "Amirhossein Abbaszadeh",
+        "Hossein Hashemi Doulabi"
+      ],
+      "year": 2026,
+      "abstract": "Platelet extraction requires whole blood to be processed within six hours of donation. To meet this deadline, blood collection organizations must optimally route a fleet of vehicles to pick up blood units from donation sites and deliver them to a processing center. This paper introduces a drone-aided blood collection routing problem in which a fleet of trucks, each equipped with a drone, operates in a synchronized manner to collect blood units before their processing time limit expires. Each truck-drone tandem can perform multiple trips throughout the planning horizon, allowing donation sites to be visited repeatedly as new blood units become available over time. We formulate this problem as a mixed-integer linear program that jointly optimizes the routing of trucks and drones, pickup schedules, and timing decisions to maximize the total number of viable blood units collected. We also develop a column generation approach that decomposes the problem into a master problem to select the optimal set of truck-drone tours and a pricing subproblem, which is solved using a tailored memetic algorithm to generate promising new columns. Through a comprehensive computational study, we show the operational benefits of integrating drones into the blood collection system. In addition, we demonstrate the superior performance of the proposed algorithm over Gurobi and two metaheuristics from the literature, namely the hybrid genetic algorithm and the invasive weed optimization, in both the drone-aided and truck-only settings.",
+      "venue": "math.OC",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2601.20693v1",
+      "source": "arXiv",
+      "retrieved_by_query": "genetic algorithm drone route planning"
+    },
+    {
+      "paper_id": "2607.06066v1",
+      "title": "Reward-Density Heuristic for Dynamic Multi-Vehicle Routing: Performance and Computational Efficiency",
+      "authors": [
+        "Manish Kolachalam",
+        "Rani Malhotra"
+      ],
+      "year": 2026,
+      "abstract": "The Vehicle Routing Problem (VRP) and its variants represent some of the most practically consequential optimization challenges in modern logistics and urban mobility. In this study, we address a dynamic, online variant combining elements of the VRP and the Orienteering Problem (OP), in which a fleet of vehicles must maximise cumulative reward collected within a fixed time horizon while continuously replanning as new tasks arrive. We propose and evaluate a reward-density heuristic for dynamic multi-vehicle assignment, referred to as the Efficiency heuristic. We evaluate this formulation across two application domains: autonomous drone task allocation and urban taxi dispatch, across multiple fleet sizes and task scales. The proposed method is compared with four classical construction heuristics and three metaheuristic algorithms (Adaptive Large Neighbourhood Search, Genetic Algorithm, and Simulated Annealing), all evaluated under identical conditions. Across all tested configurations, the Efficiency heuristic matches the solution quality of the best metaheuristic algorithms while requiring two to three orders of magnitude less planning time, establishing Pareto dominance over all competing methods on the reward-versus-compute frontier. These findings suggest a practical design principle for real-time allocation and dispatch systems: in dynamic, time-constrained routing environments, carefully designed greedy heuristics can match the output of sophisticated search procedures at a fraction of the computational cost, making them preferable for online deployment.",
+      "venue": "cs.AI",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2607.06066v1",
+      "source": "arXiv",
+      "retrieved_by_query": "genetic algorithm drone route planning"
+    },
+    {
+      "paper_id": "2604.25267v1",
+      "title": "Dynamic UGV-UAV Cooperative Path Planning in Uncertain Environments",
+      "authors": [
+        "Ninh Nguyen",
+        "Srinivas Akella"
+      ],
+      "year": 2026,
+      "abstract": "This paper addresses the Dynamic UGV-UAV Cooperative Path Planning (DUCPP) problem involving one unmanned ground vehicle (UGV) assisted by one or more unmanned aerial vehicles (UAVs) operating on an uncertain road network with potentially impassable edges. DUCPP is particularly relevant for scenarios such as disaster response, emergency supply transport, and rescue operations, where a UGV must reach a specified destination in the presence of partially unknown road conditions. To enable the UGV to travel safely and efficiently to its destination, the UAV(s) dynamically inspect edges in the environment to identify and prune damaged or impassable edges from consideration. We present multiple strategies, including a bidirectional approach, to optimize UGV-UAV cooperation for finding a safe path in an uncertain road network. Furthermore, we explore the impact of using multiple UAVs on reducing the UGV's travel time, and evaluate the associated computation time. The proposed strategies are implemented and evaluated on 100 urban road networks. The results demonstrate that the bidirectional strategy achieves the best performance in most instances, and using multiple UAVs further reduces UGV travel time at the expense of increased computation time. This paper presents a robust framework for DUCPP to achieve efficient UGV-UAV cooperation for path planning and inspection, offering practical solutions for navigation in challenging and uncertain conditions.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2604.25267v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning dynamic environment"
+    },
+    {
+      "paper_id": "2607.17085v1",
+      "title": "Planning for Mission Efficiency, Robustness, and Resilience for Unmanned Autonomous Systems (UASs) in Contested Environments",
+      "authors": [
+        "Michael J. Gaiewski",
+        "Sergey N. Vecherin",
+        "Laurel P. Williams",
+        "Igor Linkov"
+      ],
+      "year": 2026,
+      "abstract": "Unmanned Autonomous Systems (UASs) can remotely sense targets across large-scale areas but may be vulnerable to threats in contested environments. Current approaches consider efficiency through UAS path planning, but missions prioritizing robustness (i.e., the capacity to withstand disruptions) and resilience (i.e., the ability to recover from disruptions) are rarely considered despite their ability to increase mission success. This paper presents robust and resilient strategies for route planning for a fleet of UASs in a heterogeneous threat landscape. By integrating components of robustness and resilience in route planning through allowing the UASs to overlap in the waypoint locations and dynamic mission adaptation, the probability of mission success of complete area coverage can be increased. The results show that a robustness-focused strategy shows significant improvement in probability of mission success over an efficiency-based strategy, and that a resilience-based strategy outperforms both the efficiency- and robustness- based strategies. The specified methodologies provide promising future directions of research to explicitly incorporate robustness and resilience into UAS mission planning.",
+      "venue": "physics.soc-ph",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2607.17085v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAS mission planning coverage"
+    },
+    {
+      "paper_id": "2601.02812v2",
+      "title": "Beyond Sgr A* and M87*: Sub-Microarcsecond Black Hole Shadow Detection via Lunar-based Extremely Long Baseline Interferometry",
+      "authors": [
+        "Shan-Shan Zhao",
+        "Ru-Sen Lu",
+        "Lei Liu",
+        "Zhiqiang Shen",
+        "Yosuke Mizuno"
+      ],
+      "year": 2026,
+      "abstract": "The 1.3 mm ground-based very long baseline interferometry (VLBI) array Event Horizon Telescope (EHT), is limited by Earth's diameter, restricting its black hole shadow imaging to only M87* and Sgr A*. Extending baselines to the Moon would achieve ~0.7 uas angular resolution at 230 GHz, enabling shadow detection for a much larger sample of supermassive black holes (SMBHs). The concept is motivated by space VLBI missions and lunar exploration, including the ongoing Lunar Orbit VLBI EXperiment (LOVEX) aboard QueQiao-2 (Chang'E-7) and the planned International Lunar Research Station (ILRS). We assess shadow detectability for 31 SMBHs with predicted large angular sizes, exploring different telescope location and antenna size. Assuming a telescope at the lunar antipode, we simulate the Moon-Earth (u,v) coverage and show that sources with direction near the Moon's orbital plane yield projected baselines spanning from short to long, enabling sampling of the first visibility null - a key shadow signature. Using a geometric ring model, we identify six shadow-detectable candidates for Moon-Earth VLBI. Among these, M104, NGC 5077, and NGC 1052 are detectable with a 5 m lunar-based telescope; PGC 049940 requires 10 m; NGC 524 requires 20 m; and NGC 5252 requires 40 m. Furthermore, if space telescopes fill the baseline coverage gaps between Moon and Earth, the n=2 photon ring region is detectable for Sgr A*, M87* with a 10 m lunar-based telescope, and 12 candidates are detectable for the n=1 photon ring region using a lunar-based telescope of up to 40 m. These results provide a clear scientific and technical motivation for lunar-based telescopes in future black hole shadow studies.",
+      "venue": "astro-ph.GA",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2601.02812v2",
+      "source": "arXiv",
+      "retrieved_by_query": "UAS mission planning coverage"
+    },
+    {
+      "paper_id": "2508.09304v1",
+      "title": "Decision-Making-Based Path Planning for Autonomous UAVs: A Survey",
+      "authors": [
+        "Kelen C. Teixeira Vivaldini",
+        "Robert Pěnička",
+        "Martin Saska"
+      ],
+      "year": 2025,
+      "abstract": "One of the most critical features for the successful operation of autonomous UAVs is the ability to make decisions based on the information acquired from their surroundings. Each UAV must be able to make decisions during the flight in order to deal with uncertainties in its system and the environment, and to further act upon the information being received. Such decisions influence the future behavior of the UAV, which is expressed as the path plan. Thus, decision-making in path planning is an enabling technique for deploying autonomous UAVs in real-world applications. This survey provides an overview of existing studies that use aspects of decision-making in path planning, presenting the research strands for Exploration Path Planning and Informative Path Planning, and focusing on characteristics of how data have been modeled and understood. Finally, we highlight the existing challenges for relevant topics in this field.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2508.09304v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning survey"
+    },
+    {
+      "paper_id": "2506.06012v3",
+      "title": "Enhanced Trust Region Sequential Convex Optimization for Multi-Drone Thermal Screening Trajectory Planning in Urban Environments",
+      "authors": [
+        "Kaiyuan Chen",
+        "Zhengjie Hu",
+        "Shaolin Zhang",
+        "Yuanqing Xia",
+        "Wannian Liang",
+        "Shuo Wang"
+      ],
+      "year": 2025,
+      "abstract": "The rapid detection of abnormal body temperatures in urban populations is essential for managing public health risks, especially during outbreaks of infectious diseases. Multi-drone thermal screening systems offer promising solutions for fast, large-scale, and non-intrusive human temperature monitoring. However, trajectory planning for multiple drones in complex urban environments poses significant challenges, including collision avoidance, coverage efficiency, and constrained flight environments. In this study, we propose an enhanced trust region sequential convex optimization (TR-SCO) algorithm for optimal trajectory planning of multiple drones performing thermal screening tasks. Our improved algorithm integrates a refined convex optimization formulation within a trust region framework, effectively balancing trajectory smoothness, obstacle avoidance, altitude constraints, and maximum screening coverage. Simulation results demonstrate that our approach significantly improves trajectory optimality and computational efficiency compared to conventional convex optimization methods. This research provides critical insights and practical contributions toward deploying efficient multi-drone systems for real-time thermal screening in urban areas. For reader who are interested in our research, we release our source code at https://github.com/Cherry0302/Enhanced-TR-SCO.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2506.06012v3",
+      "source": "arXiv",
+      "retrieved_by_query": "drone trajectory optimization algorithm"
+    },
+    {
+      "paper_id": "2507.13647v2",
+      "title": "Improved particle swarm optimization algorithm: multi-target trajectory optimization for swarm drones",
+      "authors": [
+        "Minze Li",
+        "Wei Zhao",
+        "Ran Chen",
+        "Mingqiang Wei"
+      ],
+      "year": 2025,
+      "abstract": "Real-time trajectory planning for unmanned aerial vehicles (UAVs) in dynamic environments remains a key challenge due to high computational demands and the need for fast, adaptive responses. Traditional Particle Swarm Optimization (PSO) methods, while effective for offline planning, often struggle with premature convergence and latency in real-time scenarios. To overcome these limitations, we propose PE-PSO, an enhanced PSO-based online trajectory planner. The method introduces a persistent exploration mechanism to preserve swarm diversity and an entropy-based parameter adjustment strategy to dynamically adapt optimization behavior. UAV trajectories are modeled using B-spline curves, which ensure path smoothness while reducing optimization complexity. To extend this capability to UAV swarms, we develop a multi-agent framework that combines genetic algorithm (GA)-based task allocation with distributed PE-PSO, supporting scalable and coordinated trajectory generation. The distributed architecture allows for parallel computation and decentralized control, enabling effective cooperation among agents while maintaining real-time performance. Comprehensive simulations demonstrate that the proposed framework outperforms conventional PSO and other swarm-based planners across several metrics, including trajectory quality, energy efficiency, obstacle avoidance, and computation time. These results confirm the effectiveness and applicability of PE-PSO in real-time multi-UAV operations under complex environmental conditions.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2507.13647v2",
+      "source": "arXiv",
+      "retrieved_by_query": "drone trajectory optimization algorithm"
+    },
+    {
+      "paper_id": "2506.20311v1",
+      "title": "Real-Time Obstacle Avoidance Algorithms for Unmanned Aerial and Ground Vehicles",
+      "authors": [
+        "Jingwen Wei"
+      ],
+      "year": 2025,
+      "abstract": "The growing use of mobile robots in sectors such as automotive, agriculture, and rescue operations reflects progress in robotics and autonomy. In unmanned aerial vehicles (UAVs), most research emphasizes visual SLAM, sensor fusion, and path planning. However, applying UAVs to search and rescue missions in disaster zones remains underexplored, especially for autonomous navigation. This report develops methods for real-time and secure UAV maneuvering in complex 3D environments, crucial during forest fires. Building upon past research, it focuses on designing navigation algorithms for unfamiliar and hazardous environments, aiming to improve rescue efficiency and safety through UAV-based early warning and rapid response. The work unfolds in phases. First, a 2D fusion navigation strategy is explored, initially for mobile robots, enabling safe movement in dynamic settings. This sets the stage for advanced features such as adaptive obstacle handling and decision-making enhancements. Next, a novel 3D reactive navigation strategy is introduced for collision-free movement in forest fire simulations, addressing the unique challenges of UAV operations in such scenarios. Finally, the report proposes a unified control approach that integrates UAVs and unmanned ground vehicles (UGVs) for coordinated rescue missions in forest environments. Each phase presents challenges, proposes control models, and validates them with mathematical and simulation-based evidence. The study offers practical value and academic insights for improving the role of UAVs in natural disaster rescue operations.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2506.20311v1",
+      "source": "arXiv",
+      "retrieved_by_query": "unmanned aerial vehicle collision avoidance path planning"
+    },
+    {
+      "paper_id": "2506.23129v2",
+      "title": "Flatness-based Finite-Horizon Multi-UAV Formation Trajectory Planning and Directionally Aware Collision Avoidance Tracking",
+      "authors": [
+        "Hossein B. Jond",
+        "Logan Beaver",
+        "Martin Jiroušek",
+        "Naiemeh Ahmadlou",
+        "Veli Bakırcıoğlu",
+        "Martin Saska"
+      ],
+      "year": 2025,
+      "abstract": "Optimal collision-free formation control of the unmanned aerial vehicle (UAV) is a challenge. The state-of-the-art optimal control approaches often rely on numerical methods sensitive to initial guesses. This paper presents an innovative collision-free finite-time formation control scheme for multiple UAVs leveraging the differential flatness of the UAV dynamics, eliminating the need for numerical methods. We formulate a finite-time optimal control problem to plan a formation trajectory for feasible initial states. This optimal control problem in formation trajectory planning involves a collective performance index to meet the formation requirements to achieve relative positions and velocity consensus. It is solved by applying Pontryagin's principle. Subsequently, a collision-constrained regulating problem is addressed to ensure collision-free tracking of the planned formation trajectory. The tracking problem incorporates a directionally aware collision avoidance strategy that prioritizes avoiding UAVs in the forward path and relative approach. It assigns lower priority to those on the sides with an oblique relative approach, disregarding UAVs behind and not in the relative approach. The high-fidelity simulation results validate the effectiveness of the proposed control scheme.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2506.23129v2",
+      "source": "arXiv",
+      "retrieved_by_query": "unmanned aerial vehicle collision avoidance path planning"
+    },
+    {
+      "paper_id": "2509.13943v1",
+      "title": "Reinforcement Learning for Autonomous Point-to-Point UAV Navigation",
+      "authors": [
+        "Salim Oyinlola",
+        "Nitesh Subedi",
+        "Soumik Sarkar"
+      ],
+      "year": 2025,
+      "abstract": "Unmanned Aerial Vehicles (UAVs) are increasingly used in automated inspection, delivery, and navigation tasks that require reliable autonomy. This project develops a reinforcement learning (RL) approach to enable a single UAV to autonomously navigate between predefined points without manual intervention. The drone learns navigation policies through trial-and-error interaction, using a custom reward function that encourages goal-reaching efficiency while penalizing collisions and unsafe behavior. The control system integrates ROS with a Gym-compatible training environment, enabling flexible deployment and testing. After training, the learned policy is deployed on a real UAV platform and evaluated under practical conditions. Results show that the UAV can successfully perform autonomous navigation with minimal human oversight, demonstrating the viability of RL-based control for point-to-point drone operations in real-world scenarios.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2509.13943v1",
+      "source": "arXiv",
+      "retrieved_by_query": "reinforcement learning UAV navigation"
+    },
+    {
+      "paper_id": "2511.12618v1",
+      "title": "EcoFlight: Finding Low-Energy Paths Through Obstacles for Autonomous Sensing Drones",
+      "authors": [
+        "Jordan Leyva",
+        "Nahim J. Moran Vera",
+        "Yihan Xu",
+        "Adrien Durasno",
+        "Christopher U. Romero",
+        "Tendai Chimuka",
+        "Gabriel O. Huezo Ramirez",
+        "Ziqian Dong",
+        "Roberto Rojas-Cessa"
+      ],
+      "year": 2025,
+      "abstract": "Obstacle avoidance path planning for uncrewed aerial vehicles (UAVs), or drones, is rarely addressed in most flight path planning schemes, despite obstacles being a realistic condition. Obstacle avoidance can also be energy-intensive, making it a critical factor in efficient point-to-point drone flights. To address these gaps, we propose EcoFlight, an energy-efficient pathfinding algorithm that determines the lowest-energy route in 3D space with obstacles. The algorithm models energy consumption based on the drone propulsion system and flight dynamics. We conduct extensive evaluations, comparing EcoFlight with direct-flight and shortest-distance schemes. The simulation results across various obstacle densities show that EcoFlight consistently finds paths with lower energy consumption than comparable algorithms, particularly in high-density environments. We also demonstrate that a suitable flying speed can further enhance energy savings.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2511.12618v1",
+      "source": "arXiv",
+      "retrieved_by_query": "energy efficient UAV path planning"
+    },
+    {
+      "paper_id": "2501.09338v1",
+      "title": "Robust UAV Path Planning with Obstacle Avoidance for Emergency Rescue",
+      "authors": [
+        "Junteng Mao",
+        "Ziye Jia",
+        "Hanzhi Gu",
+        "Chenyu Shi",
+        "Haomin Shi",
+        "Lijun He",
+        "Qihui Wu"
+      ],
+      "year": 2025,
+      "abstract": "The unmanned aerial vehicles (UAVs) are efficient tools for diverse tasks such as electronic reconnaissance, agricultural operations and disaster relief. In the complex three-dimensional (3D) environments, the path planning with obstacle avoidance for UAVs is a significant issue for security assurance. In this paper, we construct a comprehensive 3D scenario with obstacles and no-fly zones for dynamic UAV trajectory. Moreover, a novel artificial potential field algorithm coupled with simulated annealing (APF-SA) is proposed to tackle the robust path planning problem. APF-SA modifies the attractive and repulsive potential functions and leverages simulated annealing to escape local minimum and converge to globally optimal solutions. Simulation results demonstrate that the effectiveness of APF-SA, enabling efficient autonomous path planning for UAVs with obstacle avoidance.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2501.09338v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning dynamic environment"
+    },
+    {
+      "paper_id": "2510.21874v1",
+      "title": "A Physics-Informed Neural Network Approach for UAV Path Planning in Dynamic Environments",
+      "authors": [
+        "Shuning Zhang"
+      ],
+      "year": 2025,
+      "abstract": "Unmanned aerial vehicles (UAVs) operating in dynamic wind fields must generate safe and energy-efficient trajectories under physical and environmental constraints. Traditional planners, such as A* and kinodynamic RRT*, often yield suboptimal or non-smooth paths due to discretization and sampling limitations. This paper presents a physics-informed neural network (PINN) framework that embeds UAV dynamics, wind disturbances, and obstacle avoidance directly into the learning process. Without requiring supervised data, the PINN learns dynamically feasible and collision-free trajectories by minimizing physical residuals and risk-aware objectives. Comparative simulations show that the proposed method outperforms A* and Kino-RRT* in control energy, smoothness, and safety margin, while maintaining similar flight efficiency. The results highlight the potential of physics-informed learning to unify model-based and data-driven planning, providing a scalable and physically consistent framework for UAV trajectory optimization.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2510.21874v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning dynamic environment"
+    },
+    {
+      "paper_id": "2507.16259v1",
+      "title": "Physics-aware Truck and Drone Delivery Planning Using Optimization & Machine Learning",
+      "authors": [
+        "Yineng Sun",
+        "Armin Fügenschuh",
+        "Vikrant Vaze"
+      ],
+      "year": 2025,
+      "abstract": "Combining an energy-efficient drone with a high-capacity truck for last-mile package delivery can benefit operators and customers by reducing delivery times and environmental impact. However, directly integrating drone flight dynamics into the combinatorially hard truck route planning problem is challenging. Simplified models that ignore drone flight physics can lead to suboptimal delivery plans. We propose an integrated formulation for the joint problem of truck route and drone trajectory planning and a new end-to-end solution approach that combines optimization and machine learning to generate high-quality solutions in practical online runtimes. Our solution method trains neural network predictors based on offline solutions to the drone trajectory optimization problem instances to approximate drone flight times, and uses these approximations to optimize the overall truck-and-drone delivery plan by augmenting an existing order-first-split-second heuristic. Our method explicitly incorporates key kinematics and energy equations in drone trajectory optimization, and thereby outperforms state-of-the-art benchmarks that ignore drone flight physics. Extensive experimentation using synthetic datasets and real-world case studies shows that the integration of drone trajectories into package delivery planning substantially improves system performance in terms of tour duration and drone energy consumption. Our modeling and computational framework can help delivery planners achieve annual savings worth millions of dollars while also benefiting the environment.",
+      "venue": "math.OC",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2507.16259v1",
+      "source": "arXiv",
+      "retrieved_by_query": "drone delivery route optimization"
+    },
+    {
+      "paper_id": "2507.17253v1",
+      "title": "Optimizing Delivery Logistics: Enhancing Speed and Safety with Drone Technology",
+      "authors": [
+        "Maharshi Shastri",
+        "Ujjval Shrivastav"
+      ],
+      "year": 2025,
+      "abstract": "The increasing demand for fast and cost effective last mile delivery solutions has catalyzed significant advancements in drone based logistics. This research describes the development of an AI integrated drone delivery system, focusing on route optimization, object detection, secure package handling, and real time tracking. The proposed system leverages YOLOv4 Tiny for object detection, the NEO 6M GPS module for navigation, and the A7670 SIM module for real time communication. A comparative analysis of lightweight AI models and hardware components is conducted to determine the optimal configuration for real time UAV based delivery. Key challenges including battery efficiency, regulatory compliance, and security considerations are addressed through the integration of machine learning techniques, IoT devices, and encryption protocols. Preliminary studies demonstrate improvement in delivery time compared to conventional ground based logistics, along with high accuracy recipient authentication through facial recognition. The study also discusses ethical implications and societal acceptance of drone deliveries, ensuring compliance with FAA, EASA and DGCA regulatory standards. Note: This paper presents the architecture, design, and preliminary simulation results of the proposed system. Experimental results, simulation benchmarks, and deployment statistics are currently being acquired. A comprehensive analysis will be included in the extended version of this work.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2507.17253v1",
+      "source": "arXiv",
+      "retrieved_by_query": "drone delivery route optimization"
+    },
+    {
+      "paper_id": "2503.24301v1",
+      "title": "QUADRO: A Hybrid Quantum Optimization Framework for Drone Delivery",
+      "authors": [
+        "James B. Holliday",
+        "Darren Blount",
+        "Hoang Quan Nguyen",
+        "Samee U. Khan",
+        "Khoa Luu"
+      ],
+      "year": 2025,
+      "abstract": "Quantum computing holds transformative potential for optimizing large-scale drone fleet operations, yet its near-term limitations necessitate hybrid approaches blending classical and quantum techniques. This work introduces Quantum Unmanned Aerial Delivery Routing Optimization (QUADRO), a novel hybrid framework addressing the Energy-Constrained Capacitated Unmanned Aerial Vehicle Routing Problem and the Unmanned Aerial Vehicle Scheduling Problem. By formulating these challenges as Quadratic Unconstrained Binary Optimization problems, QUADRO leverages the Quantum Approximate Optimization Algorithm for routing and scheduling, enhanced by classical heuristics and post-processing. We minimize total transit time in routing, considering payload and battery constraints, and optimize makespan scheduling across various drone fleets. Evaluated on adapted Augerat benchmarks (16-51 nodes), QUADRO competes against classical and prior hybrid methods, achieving scalable solutions with fewer than one hundred qubits. The proposed results underscore the viability of hybrid quantum-classical strategies for real-world drone logistics, paving the way for quantum-enhanced optimization in the Noisy Intermediate Scale Quantum era.",
+      "venue": "cs.ET",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2503.24301v1",
+      "source": "arXiv",
+      "retrieved_by_query": "drone delivery route optimization"
+    },
+    {
+      "paper_id": "2501.14325v1",
+      "title": "Joint Infrastructure Planning and Order Assignment for On-Demand Food-Delivery Services with Coordinated Drones and Human Couriers",
+      "authors": [
+        "Yang Liu",
+        "Yitong Shang",
+        "Sen Li"
+      ],
+      "year": 2025,
+      "abstract": "This paper investigates the optimal infrastructure planning and order assignment problem of an on-demand food-delivery platform with a mixed fleet of drones and human couriers. The platform has two delivery modes: (a) ground delivery and (b) drone-assisted delivery (i.e., air delivery). In ground delivery, couriers directly collect and transport orders from restaurants to destinations. For air delivery, the delivery process involves three legs: initially, a human courier picks up the order from the restaurant and transports it to a nearby launchpad, where personnel load the orders onto drones and replace batteries as needed. The loaded drone then transports the order from the launchpad to a kiosk, where another courier retrieves the order from the kiosk for final delivery. The platform must determine the optimal locations for launchpads and kiosks within a transportation network, and devise an order assignment strategy that allocates food-delivery orders between ground and air delivery considering the bundling probabilities of ground deliveries and the waiting times at launchpads and kiosks. We formulate the platform's problem as a mixed-integer nonlinear program and develop a novel neural network-assisted optimization method to obtain high-quality solutions. A case study in Hong Kong validates our model and algorithm, revealing that drone delivery reduces operational costs, minimizes courier fleet size, and increases order bundling opportunities. We also find that the expansion of air delivery services may entail larger delivery times due to the trade-off between the travel time savings induced by the faster air delivery and the associated detours incurred by intermodal transfer and extra waiting times at launchpads and kiosks, which crucially depends on the distance of the orders and the sequence of activating long-distance air delivery routes versus short-distance ones.",
+      "venue": "eess.SY",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2501.14325v1",
+      "source": "arXiv",
+      "retrieved_by_query": "drone delivery route optimization"
+    },
+    {
+      "paper_id": "2509.18734v2",
+      "title": "Learning Obstacle Avoidance using Double DQN for Quadcopter Navigation",
+      "authors": [
+        "Nishant Doshi",
+        "Amey Sutavani",
+        "Sanket Gujar"
+      ],
+      "year": 2025,
+      "abstract": "One of the challenges faced by Autonomous Aerial Vehicles is reliable navigation through urban environments. Factors like reduction in precision of Global Positioning System (GPS), narrow spaces and dynamically moving obstacles make the path planning of an aerial robot a complicated task. One of the skills required for the agent to effectively navigate through such an environment is to develop an ability to avoid collisions using information from onboard depth sensors. In this paper, we propose Reinforcement Learning of a virtual quadcopter robot agent equipped with a Depth Camera to navigate through a simulated urban environment.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2509.18734v2",
+      "source": "arXiv",
+      "retrieved_by_query": "aerial robot path planning obstacle avoidance"
+    },
+    {
+      "paper_id": "2411.07053v2",
+      "title": "UAV survey coverage path planning of complex regions containing exclusion zones",
+      "authors": [
+        "Shadman Tajwar Shahid",
+        "Shah Md. Ahasan Siddique",
+        "Md. Mahidul Alam"
+      ],
+      "year": 2024,
+      "abstract": "This article addresses the challenge of UAV survey coverage path planning for areas that are complex concave polygons, containing exclusion zones or obstacles. While standard drone path planners typically generate coverage paths for simple convex polygons, this study proposes a method to manage more intricate regions, including boundary splits, merges, and interior holes. To achieve this, polygonal decomposition techniques are used to partition the target area into convex sub-regions. The sub-polygons are then merged using a depth-first search algorithm, followed by the generation of continuous Boustrophedon paths based on connected components. Polygonal offset by the straight skeleton method was used to ensure a constant safe distance from the exclusion zones. This approach allows UAV path planning in environments with complex geometric constraints.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2411.07053v2",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning survey"
+    },
+    {
+      "paper_id": "2405.11013v1",
+      "title": "ARDDQN: Attention Recurrent Double Deep Q-Network for UAV Coverage Path Planning and Data Harvesting",
+      "authors": [
+        "Praveen Kumar",
+        "Priyadarshni",
+        "Rajiv Misra"
+      ],
+      "year": 2024,
+      "abstract": "Unmanned Aerial Vehicles (UAVs) have gained popularity in data harvesting (DH) and coverage path planning (CPP) to survey a given area efficiently and collect data from aerial perspectives, while data harvesting aims to gather information from various Internet of Things (IoT) sensor devices, coverage path planning guarantees that every location within the designated area is visited with minimal redundancy and maximum efficiency. We propose the ARDDQN (Attention-based Recurrent Double Deep Q Network), which integrates double deep Q-networks (DDQN) with recurrent neural networks (RNNs) and an attention mechanism to generate path coverage choices that maximize data collection from IoT devices and to learn a control scheme for the UAV that generalizes energy restrictions. We employ a structured environment map comprising a compressed global environment map and a local map showing the UAV agent's locate efficiently scaling to large environments. We have compared Long short-term memory (LSTM), Bi-directional long short-term memory (Bi-LSTM), Gated recurrent unit (GRU) and Bidirectional gated recurrent unit (Bi-GRU) as recurrent neural networks (RNN) to the result without RNN We propose integrating the LSTM with the Attention mechanism to the existing DDQN model, which works best on evolution parameters, i.e., data collection, landing, and coverage ratios for the CPP and data harvesting scenarios.",
+      "venue": "cs.LG",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2405.11013v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning survey"
+    },
+    {
+      "paper_id": "2306.16890v2",
+      "title": "Trajectory Poisson multi-Bernoulli mixture filter for traffic monitoring using a drone",
+      "authors": [
+        "Ángel F. García-Fernández",
+        "Jimin Xiao"
+      ],
+      "year": 2023,
+      "abstract": "This paper proposes a multi-object tracking (MOT) algorithm for traffic monitoring using a drone equipped with optical and thermal cameras. Object detections on the images are obtained using a neural network for each type of camera. The cameras are modelled as direction-of-arrival (DOA) sensors. Each DOA detection follows a von-Mises Fisher distribution, whose mean direction is obtain by projecting a vehicle position on the ground to the camera. We then use the trajectory Poisson multi-Bernoulli mixture filter (TPMBM), which is a Bayesian MOT algorithm, to optimally estimate the set of vehicle trajectories. We have also developed a parameter estimation algorithm for the measurement model. We have tested the accuracy of the resulting TPMBM filter in synthetic and experimental data sets.",
+      "venue": "cs.CV",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2306.16890v2",
+      "source": "arXiv",
+      "retrieved_by_query": "drone trajectory optimization algorithm"
+    },
+    {
+      "paper_id": "2306.16276v1",
+      "title": "Path Planning with Potential Field-Based Obstacle Avoidance in a 3D Environment by an Unmanned Aerial Vehicle",
+      "authors": [
+        "Ana Batinovic",
+        "Jurica Goricanec",
+        "Lovro Markovic",
+        "Stjepan Bogdan"
+      ],
+      "year": 2023,
+      "abstract": "In this paper we address the problem of path planning in an unknown environment with an aerial robot. The main goal is to safely follow the planned trajectory by avoiding obstacles. The proposed approach is suitable for aerial vehicles equipped with 3D sensors, such as LiDARs. It performs obstacle avoidance in real time and on an on-board computer. We present a novel algorithm based on the conventional Artifcial Potential Field (APF) that corrects the planned trajectory to avoid obstacles. To this end, our modifed algorithm uses a rotation-based component to avoid local minima. The smooth trajectory following, achieved with the MPC tracker, allows us to quickly change and re-plan the UAV trajectory. Comparative experiments in simulation have shown that our approach solves local minima problems in trajectory planning and generates more effcient paths to avoid potential collisions with static obstacles compared to the original APF method.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2306.16276v1",
+      "source": "arXiv",
+      "retrieved_by_query": "unmanned aerial vehicle collision avoidance path planning"
+    },
+    {
+      "paper_id": "2302.14543v1",
+      "title": "RRT and Velocity Obstacles-based motion planning for Unmanned Aircraft Systems Traffic Management (UTM)",
+      "authors": [
+        "Himanshu",
+        "Jinraj V Pushpangathan",
+        "Harikumar Kandath"
+      ],
+      "year": 2023,
+      "abstract": "In this paper, an algorithm for Unmanned Aircraft Systems Traffic Management (UTM) for a finite number of unmanned aerial vehicles (UAVs) is proposed. This algorithm is developed by combining the Rapidly-Exploring Random Trees (RRT) and Velocity Obstacle (VO) algorithms and is referred to as the RRT-VO UTM algorithm. Here, the RRT algorithm works offline to generate obstacle-free waypoints in a given environment with known static obstacles. The VO algorithm, on the other hand, operates online to avoid collisions with other UAVS and known static obstacles. The boundary of the static obstacles are approximated by small circles to facilitate the formulation of VO algorithm. The proposed algorithm's performance is evaluated using numerical simulation and then compared to the well-known artificial potential field (APF) algorithm for collision avoidance. The advantages of the proposed method are clearly shown in terms of lower path length and collision avoidance capabilities for a challenging scenario.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2302.14543v1",
+      "source": "arXiv",
+      "retrieved_by_query": "unmanned aerial vehicle collision avoidance path planning"
+    },
+    {
+      "paper_id": "2412.06313v1",
+      "title": "Vision-Based Deep Reinforcement Learning of UAV Autonomous Navigation Using Privileged Information",
+      "authors": [
+        "Junqiao Wang",
+        "Zhongliang Yu",
+        "Dong Zhou",
+        "Jiaqi Shi",
+        "Runran Deng"
+      ],
+      "year": 2024,
+      "abstract": "The capability of UAVs for efficient autonomous navigation and obstacle avoidance in complex and unknown environments is critical for applications in agricultural irrigation, disaster relief and logistics. In this paper, we propose the DPRL (Distributed Privileged Reinforcement Learning) navigation algorithm, an end-to-end policy designed to address the challenge of high-speed autonomous UAV navigation under partially observable environmental conditions. Our approach combines deep reinforcement learning with privileged learning to overcome the impact of observation data corruption caused by partial observability. We leverage an asymmetric Actor-Critic architecture to provide the agent with privileged information during training, which enhances the model's perceptual capabilities. Additionally, we present a multi-agent exploration strategy across diverse environments to accelerate experience collection, which in turn expedites model convergence. We conducted extensive simulations across various scenarios, benchmarking our DPRL algorithm against the state-of-the-art navigation algorithms. The results consistently demonstrate the superior performance of our algorithm in terms of flight efficiency, robustness and overall success rate.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2412.06313v1",
+      "source": "arXiv",
+      "retrieved_by_query": "reinforcement learning UAV navigation"
+    },
+    {
+      "paper_id": "2411.02772v3",
+      "title": "Communication and Energy-Aware Multi-UAV Coverage Path Planning for Networked Operations",
+      "authors": [
+        "Mohamed Samshad",
+        "Ketan Rajawat"
+      ],
+      "year": 2024,
+      "abstract": "This paper presents a communication and energy-aware multi-UAV Coverage Path Planning (mCPP) method for scenarios requiring continuous inter-UAV communication, such as cooperative search and rescue and surveillance missions. Unlike existing mCPP solutions that focus on energy, time, or coverage efficiency, the proposed method generates coverage paths that minimize a specified combination of energy and inter-UAV connectivity radius. Key features of the proposed algorithm include a simplified and validated energy consumption model, an efficient connectivity radius estimator, and an optimization framework that enables us to search for the optimal paths over irregular and obstacle-rich regions. The effectiveness and utility of the proposed algorithm is validated through simulations on various test regions with and without no-fly-zones. Real-world experiments on a three-UAV system demonstrate the remarkably high 99% match between the estimated and actual communication range requirement.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2411.02772v3",
+      "source": "arXiv",
+      "retrieved_by_query": "energy efficient UAV path planning"
+    },
+    {
+      "paper_id": "2312.17340v1",
+      "title": "Assisted Path Planning for a UGV-UAV Team Through a Stochastic Network",
+      "authors": [
+        "Abhay Singh Bhadoriya",
+        "Sivakumar Rathinam",
+        "Swaroop Darbha",
+        "David W. Casbeer",
+        "Satyanarayana G. Manyam"
+      ],
+      "year": 2023,
+      "abstract": "In this article, we consider a multi-agent path planning problem in a stochastic environment. The environment, which can be an urban road network, is represented by a graph where the travel time for selected road segments (impeded edges) is a random variable because of traffic congestion. An unmanned ground vehicle (UGV) wishes to travel from a starting location to a destination while minimizing the arrival time at the destination. UGV can traverse through an impeded edge but the true travel time is only realized at the end of that edge. This implies that the UGV can potentially get stuck in an impeded edge with high travel time. A support vehicle, such as an unmanned aerial vehicle (UAV) is simultaneously deployed from its starting position to assist the UGV by inspecting and realizing the true cost of impeded edges. With the updated information from UAV, UGV can efficiently reroute its path to the destination. The UGV does not wait at any time until it reaches the destination. The UAV is permitted to terminate its path at any vertex. The goal is then to develop an online algorithm to determine efficient paths for the UGV and the UAV based on the current information so that the UGV reaches the destination in minimum time. We refer to this problem as Stochastic Assisted Path Planning (SAPP). We present Dynamic $k$-Shortest Path Planning (D*KSPP) algorithm for the UGV planning and Rural Postman Problem (RPP) formulation for the UAV planning. Due to the scalability challenges of RPP, we also present a heuristic based Priority Assignment Algorithm (PAA) for the UAV planning. Computational results are presented to corroborate the effectiveness of the proposed algorithm to solve SAPP.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2312.17340v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning dynamic environment"
+    },
+    {
+      "paper_id": "2312.04943v2",
+      "title": "UAV Path Planning for Object Observation with Quality Constraints: A Dynamic Programming Approach",
+      "authors": [
+        "Jiawei Wang",
+        "Weiwei Wu",
+        "Yijing Wang",
+        "Yan Lyu",
+        "Vincent Chau"
+      ],
+      "year": 2023,
+      "abstract": "This paper addresses a UAV path planning task that seeks to observe a set of objects while satisfying the observation quality constraint. A dynamic programming algorithm is proposed that enables the UAV to observe the target objects with the shortest path while subjecting to the observation quality constraint. The objects have their own facing direction and restricted observation range. With an observing order, the algorithm achieves $(1+ε)$-approximation ratio in theory and runs in polynomial time. The extensive results demonstrate that the algorithm produces near-optimal solutions, the effectiveness of which is also tested and proved in the Airsim simulator, a realistic virtual environment.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2312.04943v2",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning dynamic environment"
+    },
+    {
+      "paper_id": "2410.18777v1",
+      "title": "Online path planning for kinematic-constrained UAVs in a dynamic environment based on a Differential Evolution algorithm",
+      "authors": [
+        "Elias J. R. Freitas",
+        "Miri Weiss Cohen",
+        "Frederico G. Guimarães",
+        "Luciano C. A. Pimenta"
+      ],
+      "year": 2024,
+      "abstract": "This research presents an online path planner for Unmanned Aerial Vehicles (UAVs) that can handle dynamic obstacles and UAV motion constraints, including maximum curvature and desired orientations. Our proposed planner uses a NURBS path representation and a Differential Evolution algorithm, incorporating concepts from the Velocity Obstacle approach in a constraint function. Initial results show that our approach is feasible and provides a foundation for future extensions to three-dimensional (3D) environments.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2410.18777v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning dynamic environment"
+    },
+    {
+      "paper_id": "2404.17711v1",
+      "title": "Optimal Delivery with a Faulty Drone",
+      "authors": [
+        "Jared Coleman",
+        "Danny Krizanc",
+        "Evangelos Kranakis",
+        "Oscar Morales-Ponce"
+      ],
+      "year": 2024,
+      "abstract": "We introduce and study a new cooperative delivery problem inspired by drone-assisted package delivery. We consider a scenario where a drone, en route to deliver a package to a destination (a point on the plane), unexpectedly loses communication with its central command station. The command station cannot know whether the drone's system has wholly malfunctioned or merely experienced a communications failure. Consequently, a second, helper drone must be deployed to retrieve the package to ensure successful delivery. The central question of this study is to find the optimal trajectory for this second drone. We demonstrate that the optimal solution relies heavily on the relative spatial positioning of the command station, the destination point, and the last known location of the disconnected drone.",
+      "venue": "cs.DM",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2404.17711v1",
+      "source": "arXiv",
+      "retrieved_by_query": "drone delivery route optimization"
+    },
+    {
+      "paper_id": "2402.00829v1",
+      "title": "The En Route Truck-Drone Delivery Problem",
+      "authors": [
+        "Danny Krizanc",
+        "Lata Narayanan",
+        "Jaroslav Opatrny",
+        "Denis Pankratov"
+      ],
+      "year": 2024,
+      "abstract": "We study the truck-drone cooperative delivery problem in a setting where a single truck carrying a drone travels at constant speed on a straight-line trajectory/street. Delivery to clients located in the plane and not on the truck's trajectory is performed by the drone, which has limited carrying capacity and flying range, and whose battery can be recharged when on the truck. We show that the problem of maximizing the number of deliveries is strongly NP-hard even in this simple setting. We present a 2-approximation algorithm for the problem, and an optimal algorithm for a non-trivial family of instances.",
+      "venue": "cs.DS",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2402.00829v1",
+      "source": "arXiv",
+      "retrieved_by_query": "drone delivery route optimization"
+    },
+    {
+      "paper_id": "2408.02141v3",
+      "title": "MASPA: An efficient strategy for path planning with a tethered marsupial robotics system",
+      "authors": [
+        "Jesús Capitán",
+        "José M. Díaz-Báñez",
+        "Miguel A. Pérez-Cutiño",
+        "Fabio Rodríguez",
+        "Inmaculada Ventura"
+      ],
+      "year": 2024,
+      "abstract": "A tethered marsupial robotics system comprises three components: an Unmanned Ground Vehicle (UGV), an Unmanned Aerial Vehicle (UAV), and a tether connecting both robots. Marsupial systems are highly beneficial in industry as they extend the UAV's battery life during flight. This paper introduces a novel strategy for a specific path planning problem in marsupial systems, where each of the three components must avoid collisions with ground and aerial obstacles modeled as 3D cuboids. Given an initial configuration in which the UAV is positioned atop the UGV, the goal is to reach an aerial target with the UAV. We assume that the UGV first moves to a position from which the UAV can take off and fly through a vertical plane to reach an aerial target. We propose an approach that discretizes the space to approximate an optimal solution, minimizing the sum of the lengths of the ground and air paths. First, we assume a taut tether and use a novel algorithm that leverages the convexity of the tether and the geometry of obstacles to efficiently determine the locus of feasible take-off points for the UAV. We then apply this result to scenarios that involve loose tethers. The simulation test results show that our approach can solve complex situations in seconds, outperforming a baseline planning algorithm based on RRT* (Rapidly exploring Random Trees).",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2408.02141v3",
+      "source": "arXiv",
+      "retrieved_by_query": "aerial robot path planning obstacle avoidance"
+    },
+    {
+      "paper_id": "2312.15109v1",
+      "title": "UAS-based Automated Structural Inspection Path Planning via Visual Data Analytics and Optimization",
+      "authors": [
+        "Yuxiang Zhao",
+        "Benhao Lu",
+        "Mohamad Alipour"
+      ],
+      "year": 2023,
+      "abstract": "Unmanned Aerial Systems (UAS) have gained significant traction for their application in infrastructure inspections. However, considering the enormous scale and complex nature of infrastructure, automation is essential for improving the efficiency and quality of inspection operations. One of the core problems in this regard is electing an optimal automated flight path that can achieve the mission objectives while minimizing flight time. This paper presents an effective formulation for the path planning problem in the context of structural inspections. Coverage is guaranteed as a constraint to ensure damage detectability and path length is minimized as an objective, thus maximizing efficiency while ensuring inspection quality. A two-stage algorithm is then devised to solve the path planning problem, composed of a genetic algorithm for determining the positions of viewpoints and a greedy algorithm for calculating the poses. A comprehensive sensitivity analysis is conducted to demonstrate the proposed algorithm's effectiveness and range of applicability. Applied examples of the algorithm, including partial space inspection with no-fly zones and focused inspection, are also presented, demonstrating the flexibility of the proposed method to meet real-world structural inspection requirements. In conclusion, the results of this study highlight the feasibility of the proposed approach and establish the groundwork for incorporating automation into UAS-based structural inspection mission planning.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2312.15109v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAS mission planning coverage"
+    },
+    {
+      "paper_id": "2302.09653v1",
+      "title": "Remote Identification Trajectory Coverage in Urban Air Mobility Applications",
+      "authors": [
+        "Hejun Huang",
+        "Billy Mazotti",
+        "Joseph Kim",
+        "Max Z. Li"
+      ],
+      "year": 2023,
+      "abstract": "As Urban Air Mobility (UAM) and Advanced Air Mobility (AAM) continue to mature, a safety-critical system that will need to be implemented in tandem is Remote Identification (Remote ID) for uncrewed aircraft systems (UAS). To ensure successful and efficient deployment (e.g., maximal surveillance of UAS trajectories), as well as to better understand secondary impacts (e.g., consumer privacy risks in collecting real-time UAS trajectory information), the coverage of broadcast-receive Remote ID architectures needs to be characterized. Motivated by this need, we examine theoretical and empirical trajectory coverage of several common Remote ID technologies (e.g., Bluetooth, Wi-Fi) deployed for urban package delivery missions, a commonly-cited use case for UAM and AAM. We derive methods to explicitly compute expected coverage proportions under idealized geometries, as well as conduct case studies with realistic city geographies and UAS path planning algorithms. An example of results include approximate magnitudes of Remote ID receivers needed (approximately 500-5000 receivers needed to achieve 50-95\\% coverage for Bluetooth Legacy, and approximately 10-40 receivers needed for the same coverage range for Wi-Fi NAN/Beacon, assuming a cruise altitude of 200 feet) to achieve specific trajectory coverage proportions for San Francisco, California. Our analyses, combined with complementary works related to Remote ID bandwidth and deployment topologies, can help guide municipal authorities and AAM stakeholders in future Remote ID system deployments and upkeep.",
+      "venue": "eess.SY",
+      "citation_count": 0,
+      "doi": null,
+      "url": "https://arxiv.org/abs/2302.09653v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAS mission planning coverage"
+    },
+    {
+      "paper_id": "2010.06917v4",
+      "title": "UAV Path Planning using Global and Local Map Information with Deep Reinforcement Learning",
+      "authors": [
+        "Mirco Theile",
+        "Harald Bayerlein",
+        "Richard Nai",
+        "David Gesbert",
+        "Marco Caccamo"
+      ],
+      "year": 2020,
+      "abstract": "Path planning methods for autonomous unmanned aerial vehicles (UAVs) are typically designed for one specific type of mission. This work presents a method for autonomous UAV path planning based on deep reinforcement learning (DRL) that can be applied to a wide range of mission scenarios. Specifically, we compare coverage path planning (CPP), where the UAV's goal is to survey an area of interest to data harvesting (DH), where the UAV collects data from distributed Internet of Things (IoT) sensor devices. By exploiting structured map information of the environment, we train double deep Q-networks (DDQNs) with identical architectures on both distinctly different mission scenarios to make movement decisions that balance the respective mission goal with navigation constraints. By introducing a novel approach exploiting a compressed global map of the environment combined with a cropped but uncompressed local map showing the vicinity of the UAV agent, we demonstrate that the proposed method can efficiently scale to large environments. We also extend previous results for generalizing control policies that require no retraining when scenario parameters change and offer a detailed analysis of crucial map processing parameters' effects on path planning performance.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": "10.1109/ICAR53236.2021.9659413",
+      "url": "https://arxiv.org/abs/2010.06917v4",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning survey"
+    },
+    {
+      "paper_id": "1705.08010v1",
+      "title": "Dynamic Motion Planning for Aerial Surveillance on a Fixed-Wing UAV",
+      "authors": [
+        "Vaibhav Darbari",
+        "Saksham Gupta",
+        "Om Prakash Verma"
+      ],
+      "year": 2017,
+      "abstract": "We present an efficient path planning algorithm for an Unmanned Aerial Vehicle surveying a cluttered urban landscape. A special emphasis is on maximizing area surveyed while adhering to constraints of the UAV and partially known and updating environment. A Voronoi bias is introduced in the probabilistic roadmap building phase to identify certain critical milestones for maximal surveillance of the search space. A kinematically feasible but coarse tour connecting these milestones is generated by the global path planner. A local path planner then generates smooth motion primitives between consecutive nodes of the global path based on UAV as a Dubins vehicle and taking into account any impending obstacles. A Markov Decision Process (MDP) models the control policy for the UAV and determines the optimal action to be undertaken for evading the obstacles in the vicinity with minimal deviation from current path. The efficacy of the proposed algorithm is evaluated in an updating simulation environment with dynamic and static obstacles.",
+      "venue": "cs.RO",
+      "citation_count": 0,
+      "doi": "10.1109/ICUAS.2017.7991463",
+      "url": "https://arxiv.org/abs/1705.08010v1",
+      "source": "arXiv",
+      "retrieved_by_query": "UAV path planning survey"
+    },
+    {
+      "paper_id": "1906.00777v2",
+      "title": "Multi-Drone 3D Trajectory Planning and Scheduling in Drone Assisted Radio Access Networks",
+      "authors": [
+        "Weisen Shi",
+        "Junlng Li",
+        "Nan Cheng",
+        "Feng Lyu",
+        "Shan Zhang",
+        "Haibo Zhou",
+        "Xuemin Shen"
+      ],
+      "year": 2019,
+      "abstract": "Drone base station (DBS) is a promising technique to extend wireless connections for uncovered users of terrestrial radio access networks (RAN). To improve user fairness and network performance, in this paper, we design 3D trajectories of multiple DBSs in the drone assisted radio access networks (DA-RAN) where DBSs fly over associated areas of interests (AoIs) and relay communications between the base station (BS) and users in AoIs. We formulate the multi-DBS 3D trajectory planning and scheduling as a mixed integer non-linear programming (MINLP) problem with the objective of minimizing the average DBS-to-user (D2U) pathloss. The 3D trajectory variations in both horizontal and vertical directions, as well as the state-of-the-art DBS-related channel models are considered in the formulation. To address the non-convexity and NP-hardness of the MINLP problem, we first decouple it into multiple integer linear programming (ILP) and quasi-convex sub-problems in which AoI association, D2U communication scheduling, horizontal trajectories and flying heights of DBSs are respectively optimized. Then, we design a multi-DBS 3D trajectory planning and scheduling algorithm to solve the sub-problems iteratively based on the block coordinate descent (BCD) method. A k-means-based initial trajectory generation and a search-based start slot scheduling are considered in the proposed algorithm to improve trajectory design performance and ensure inter-DBS distance constraint, respectively. Extensive simulations are conducted to investigate the impacts of DBS quantity, horizontal speed and initial trajectory on the trajectory planning results. Compared with the static DBS deployment, the proposed trajectory planning can achieve 10-15 dB reduction on average D2U pathloss, and reduce the D2U pathloss standard deviation by 68%, which indicate the improvements of network performance and user fairness.",
+      "venue": "cs.NI",
+      "citation_count": 0,
+      "doi": "10.1109/TVT.2019.2925629",
+      "url": "https://arxiv.org/abs/1906.00777v2",
+      "source": "arXiv",
+      "retrieved_by_query": "drone trajectory optimization algorithm"
+    }
+  ],
+  "statistics": {
+    "total_queries": 10,
+    "raw_results": 71,
+    "after_deduplication": 69,
+    "final_candidates": 40,
+    "year_range": [
+      2017,
+      2026
+    ],
+    "papers_with_abstract": 40,
+    "papers_with_doi": 5
+  },
+  "status": "success"
+}

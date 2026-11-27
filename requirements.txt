@@ -1,0 +1,10 @@
+# 实时模式核心依赖（Python 3.10+）
+langchain-core>=0.3,<2
+langchain-openai>=0.3,<2
+openai>=1.50,<3
+pydantic>=2.7,<3
+python-dotenv>=1.0,<2
+requests>=2.31,<3
+
+# 可选联网补充论文信息；未配置 TAVILY_API_KEY 时自动跳过
+tavily-python>=0.5,<1
